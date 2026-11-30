@@ -23,8 +23,8 @@ Si lanzáis inferencias (y usáis el parámetro de save), los resultados se guar
 
 ## Cosas a teer en cuenta
 
-* Los PCs de clase **no tienen GPU**, el entrenamiento puede tardar varios minutos. Tened paciencia....
-* Si en vurestros PCs tenéis GPU NVIDIA con CUDA, YOLO la detectará automáticamente, os irá más rápido
+* Algunos  PCs de clase **no tienen GPU**, el entrenamiento puede tardar varios minutos. Tened paciencia....
+* Si en vurestros PCs tenéis GPU NVIDIA con CUDA, YOLO la detectará automáticamente, os irá más rápido, así como en los PCs grandes de clase
 * La idea es ajustar los parámetros (`epochs`, `imgsz`, `conf`) en el script para experimentar.
 
 ---
