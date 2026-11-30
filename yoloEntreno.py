@@ -7,8 +7,8 @@ from ultralytics import YOLO
 
 def main():
 
-    modeloSinEntrenar = "yolo11n.yaml"
-    modeloEntrenado = "yolo11n.pt"
+    modeloSinEntrenar = "yolo26n.yaml"
+    modeloEntrenado = "yolo26n.pt"
     numEpochs = 2 # En la docu se recomienda... empezar en 100!
 
     model = YOLO(modeloEntrenado)

@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 
 # Cargar el modelo preentrenado
-model = YOLO("yolo11n.pt")
+model = YOLO("yolo26n.pt")
 
 
 def detectar(img):
@@ -47,4 +47,4 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(share=True)
