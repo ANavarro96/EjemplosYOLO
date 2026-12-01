@@ -15,7 +15,8 @@ def main():
 
 
     # 1) Uso las imagenes que defino en mi .yaml
-    model.train(data="dataCheetah.yaml", epochs=numEpochs, imgsz=640, batch=-1)
+    model.train(data="dataCheetah.yaml", epochs=numEpochs,
+                 imgsz=640, batch=-1)
 
     # 2) Vamos a ver que tal predice...
     results = model.predict(

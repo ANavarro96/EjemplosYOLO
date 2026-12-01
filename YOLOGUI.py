@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 
 # Cargar el modelo preentrenado
-model = YOLO("yolo26n.pt")
+model = YOLO("runs/detect/train-2/weights/last.pt")
 
 
 def detectar(img):
