@@ -1,0 +1,13 @@
+train: train_parrot/train/images
+val: train_parrot/valid/images
+test: train_parrot/test/images
+
+nc: 17
+names: ['African grey parrot', 'Amazon parrot', 'Aratinga', 'Budgerigar', 'Caique', 'Cockatiel', 'Cockatoo', 'Eclectus parrot', 'Green cheek conure', 'Kakariki', 'Lorikeet', 'Lovebird', 'Macaw', 'Monk parakeet', 'Pacific parrotlet', 'Rosella', 'Senegal parrot']
+
+roboflow:
+  workspace: bruno-lee-hi92i
+  project: parrot-detection-vl54n
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/bruno-lee-hi92i/parrot-detection-vl54n/dataset/3

@@ -4,8 +4,8 @@ import cv2
 import numpy as np
 
 # Cargar el modelo preentrenado
-model = YOLO("yolo26n.pt")
-
+#model = YOLO("yolo26n.pt")
+model = YOLO("EjemplosYOLO/runs/detect/train/weights/last.pt")
 
 def detectar(img):
     # Llamo al modelo, le digo que NO me dibuje cajitas con una probabilidad de menos del 25%
